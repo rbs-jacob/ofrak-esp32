@@ -1,0 +1,11 @@
+[project]
+name = "ofrak-esp32"
+authors = [
+  { name = "Jake Jepson", email = "jake@redballoonsecurity.com" },
+]
+description = "Unpack ESP32 firmware binaries using OFRAK"
+version = "0.0.1rc0"
+
+dependencies = [
+  "esptool == 4.8.1",
+]
